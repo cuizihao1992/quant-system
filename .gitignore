@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+db/*.db
+logs/*.log
+results/*.json
+data/raw/*
+data/exports/*
+!.gitkeep

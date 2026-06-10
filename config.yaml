@@ -1,0 +1,10 @@
+app:
+  title: "个人量化交易系统 MVP"
+database:
+  path: "db/quant.db"
+defaults:
+  initial_cash: 100000
+  commission_rate: 0.0003
+  position_pct: 0.95
+  short_window: 5
+  long_window: 20
